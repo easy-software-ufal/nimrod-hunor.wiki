@@ -50,7 +50,7 @@ The purpose of this study is to evaluate automatic behavioral testing to suggest
   * xstream
 
 * **Results**
-  * [under construction]
+  * [Link to Google Docs](https://docs.google.com/spreadsheets/d/1fsKy_UGOfDHujQhD-k8eSZRTOx7NWY6wTdVyOXBZHKo/edit?usp=sharing)
 
 * **Replicate**
 
