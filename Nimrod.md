@@ -25,6 +25,8 @@ The results indicate that the approach is very effective in suggesting equivalen
 It has reached more than 96% of accuracy in five out of eight subjects studied.
 Compared with manual analysis of the surviving mutants, our approach takes a third of the time to suggest equivalents and is 25 times faster to indicate non-equivalents. 
 
+* **Link to Download the Tool**
+  * [Nimrod](https://github.com/easy-software-ufal/nimrod-hunor)
 
 * **Goal**
 The purpose of this study is to evaluate automatic behavioral testing to suggest equivalent mutants from the mutation tester point of view in the context of mutation analysis.
