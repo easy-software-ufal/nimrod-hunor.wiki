@@ -1,5 +1,5 @@
 # Suggesting Equivalent Mutants Through Automated Behavioral Testing
-### Published at: X 
+### Published at: [...] 
 ### Authors: Leo Fernandes, Marcio Guimarães, Márcio Ribeiro, Rohit Gheyi, Marcio Delamaro, André Santos
 
 ***
@@ -25,6 +25,20 @@ The results indicate that the approach is very effective in suggesting equivalen
 It has reached more than 96% of accuracy in five out of eight subjects studied.
 Compared with manual analysis of the surviving mutants, our approach takes a third of the time to suggest equivalents and is 25 times faster to indicate non-equivalents. 
 
+
+* **Goal**
+The purpose of this study is to evaluate automatic behavioral testing to suggest equivalent mutants from the mutation tester point of view in the context of mutation analysis.
+
+* **Questions**
+
+  * **RQ1**. How effective is Nimrod in suggesting equivalent mutants?
+
+  * **RQ2**. How long does Nimrod take to analyze a mutant?
+
+  * **RQ3**. What are the characteristics of the mutants that Nimrod incorrectly identifies as equivalent (false positives)?
+
+  * **RQ4**. Which mutation operators commonly lead Nimrod to fail?
+
 * **Subjects**
   * bisect
   * commons-lang
@@ -34,7 +48,7 @@ Compared with manual analysis of the surviving mutants, our approach takes a thi
   * xstream
 
 * **Results**
-
+  * [under construction]
 
 * **Replicate**
 
